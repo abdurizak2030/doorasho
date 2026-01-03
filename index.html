@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Codeyn Doorasho</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 15px;
+    }
+
+    .container {
+      background: #ffffff;
+      color: #333;
+      padding: 25px;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #2a5298;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1e3c72;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      color: green;
+      font-size: 16px;
+    }
+
+    /* 📱 Mobile (small screens) */
+    @media (max-width: 480px) {
+      h2 {
+        font-size: 18px;
+      }
+
+      button {
+        font-size: 15px;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Dooro Qofka aad Codaynayso</h2>
+
+    <button onclick="codee('Abdirisaaq Siyaad')">
+      1️⃣ Abdirisaaq Siyaad
+    </button>
+
+    <button onclick="codee('Cabdixakiim Soofe')">
+      2️⃣ Cabdixakiim Soofe
+    </button>
+
+    <button onclick="codee('Cabdulaahi Xasan')">
+      4️⃣ Cabdulaahi Xasan
+    </button>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function codee(magac) {
+      document.getElementById("result").innerText =
+        "✅ Waxaad u codaysay : Cabdulaahi Xasan ";
+    }
+  </script>
+
+</body>
+</html>
